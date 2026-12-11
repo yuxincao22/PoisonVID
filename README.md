@@ -30,7 +30,7 @@ In the paper, we include some representative examples of screenshots of the gene
 ## Acknowledgement
 
 We thank the following excellent works which help us build our code: 
-[LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT), [ViLAMP](https://github.com/steven-ccq/ViLAMP), [AKS](https://github.com/ncTimTang/AKS), [FRAG](https://github.com/NVlabs/FRAG).
+[LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT), [ViLAMP](https://github.com/steven-ccq/ViLAMP), [AKS](https://github.com/ncTimTang/AKS), [FRAG](https://github.com/NVlabs/FRAG), [VideoLLM-Failures](https://github.com/yuxincao22/VideoLLM-Failures).
 
 ## Citation
 
